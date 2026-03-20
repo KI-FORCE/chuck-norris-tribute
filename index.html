@@ -175,6 +175,39 @@ a:hover {
   width: 100%;
 }
 
+.audio-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gold-dark);
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--gold);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-right: 0.75rem;
+}
+
+.audio-toggle:hover {
+  background: rgba(212, 175, 55, 0.25);
+  border-color: var(--gold);
+  transform: scale(1.1);
+}
+
+.audio-toggle.playing {
+  border-color: var(--crimson);
+  background: rgba(196, 30, 58, 0.15);
+  color: var(--crimson-light);
+  animation: audioPulse 2s ease-in-out infinite;
+}
+
+@keyframes audioPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(196, 30, 58, 0.3); }
+  50% { box-shadow: 0 0 12px 4px rgba(196, 30, 58, 0.15); }
+}
+
 .hamburger {
   display: none;
   flex-direction: column;
@@ -1355,10 +1388,17 @@ footer a:hover {
     <li><a href="#legacy">Legacy</a></li>
     <li><a href="#quotes">Quotes</a></li>
   </ul>
+  <button class="audio-toggle" id="audioToggle" aria-label="Toggle music" title="Play tribute soundtrack">
+    <svg class="audio-icon-play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+    <svg class="audio-icon-pause" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+  </button>
   <button class="hamburger" id="hamburger" aria-label="Toggle menu">
     <span></span><span></span><span></span>
   </button>
 </nav>
+<audio id="bgAudio" loop preload="auto">
+  <source src="theme.mp3" type="audio/mpeg">
+</audio>
 
 <div class="mobile-menu" id="mobileMenu">
   <a href="#bio" onclick="closeMobile()">Biography</a>
@@ -1982,6 +2022,29 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 
 // ---- Mobile menu ----
+// ===== AUDIO PLAYER =====
+const audioToggle = document.getElementById('audioToggle');
+const bgAudio = document.getElementById('bgAudio');
+const iconPlay = audioToggle.querySelector('.audio-icon-play');
+const iconPause = audioToggle.querySelector('.audio-icon-pause');
+bgAudio.volume = 0.4;
+
+audioToggle.addEventListener('click', () => {
+  if (bgAudio.paused) {
+    bgAudio.play().then(() => {
+      iconPlay.style.display = 'none';
+      iconPause.style.display = 'block';
+      audioToggle.classList.add('playing');
+    }).catch(() => {});
+  } else {
+    bgAudio.pause();
+    iconPlay.style.display = 'block';
+    iconPause.style.display = 'none';
+    audioToggle.classList.remove('playing');
+  }
+});
+
+// ===== HAMBURGER MENU =====
 const hamburger = document.getElementById('hamburger');
 const mobileMenu = document.getElementById('mobileMenu');
 
