@@ -1,0 +1,2078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+
+<!-- Built with Perplexity Computer — https://www.perplexity.ai/computer -->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chuck Norris — 1940–2026 | The Man. The Legend. The Myth.</title>
+<meta name="description" content="A tribute to Chuck Norris (1940–2026) — martial arts champion, action movie icon, and cultural legend. Rest in power.">
+<meta property="og:title" content="Chuck Norris — 1940–2026">
+<meta property="og:description" content="The Man. The Legend. The Myth. A tribute to a true American icon.">
+<meta property="og:type" content="website">
+
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&f[]=satoshi@300,400,500,700,900&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================
+   RESET & BASE
+   ============================================ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --black: #0a0a0a;
+  --black-light: #111111;
+  --black-lighter: #1a1a1a;
+  --gray-900: #222222;
+  --gray-800: #2a2a2a;
+  --gray-700: #333333;
+  --gray-600: #555555;
+  --gray-500: #777777;
+  --gray-400: #999999;
+  --gray-300: #b0b0b0;
+  --gray-200: #cccccc;
+  --white: #f0f0f0;
+  --white-pure: #ffffff;
+
+  --crimson: #c41e3a;
+  --crimson-dark: #8b0000;
+  --crimson-light: #e63950;
+
+  --gold: #d4af37;
+  --gold-light: #ffd700;
+  --gold-dark: #b8960c;
+
+  --steel: #4a5568;
+  --steel-light: #718096;
+
+  --font-display: 'Clash Display', sans-serif;
+  --font-body: 'Satoshi', sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--black);
+  color: var(--gray-300);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--gold);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--gold-light);
+}
+
+/* ============================================
+   NAVIGATION
+   ============================================ */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: background 0.4s ease, backdrop-filter 0.4s ease, padding 0.4s ease;
+}
+
+.nav.scrolled {
+  background: rgba(10, 10, 10, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 0.75rem 2rem;
+  border-bottom: 1px solid rgba(196, 30, 58, 0.15);
+}
+
+.nav-logo {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--white);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.nav-logo span {
+  color: var(--crimson);
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--gray-400);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--crimson);
+  transition: width 0.3s var(--ease-out-expo);
+}
+
+.nav-links a:hover {
+  color: var(--white);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 4px;
+  z-index: 1001;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--white);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(10, 10, 10, 0.98);
+  z-index: 999;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.mobile-menu.active {
+  display: flex;
+}
+
+.mobile-menu a {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--gray-300);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: color 0.3s ease;
+}
+
+.mobile-menu a:hover {
+  color: var(--crimson);
+}
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  filter: brightness(0.3) contrast(1.1) saturate(0.8);
+}
+
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at center, rgba(10,10,10,0.3) 0%, rgba(10,10,10,0.85) 70%),
+    linear-gradient(to bottom, rgba(10,10,10,0.2) 0%, rgba(10,10,10,0.6) 60%, var(--black) 100%);
+}
+
+.hero-gradient-anim {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.15;
+  background: linear-gradient(135deg, var(--crimson-dark), transparent 50%, var(--gold-dark), transparent 80%);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  25% { background-position: 100% 0%; }
+  50% { background-position: 100% 100%; }
+  75% { background-position: 0% 100%; }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  padding: 0 2rem;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--crimson-light);
+  margin-bottom: 1.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s 0.3s var(--ease-out-expo) forwards;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 10vw, 8rem);
+  font-weight: 700;
+  line-height: 0.9;
+  color: var(--white-pure);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.75rem;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 1s 0.5s var(--ease-out-expo) forwards;
+}
+
+.hero-dates {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  font-weight: 300;
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  margin-bottom: 1.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s 0.7s var(--ease-out-expo) forwards;
+}
+
+.hero-tagline {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  font-weight: 300;
+  color: var(--gray-400);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s 0.9s var(--ease-out-expo) forwards;
+}
+
+.hero-dedication {
+  font-family: var(--font-display);
+  font-size: clamp(0.9rem, 1.5vw, 1.15rem);
+  font-weight: 500;
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-top: 1.25rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s 1.2s var(--ease-out-expo) forwards;
+}
+
+.hero-line {
+  width: 60px;
+  height: 2px;
+  background: var(--crimson);
+  margin: 2rem auto 0;
+  opacity: 0;
+  animation: fadeIn 1s 1.2s ease forwards;
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0;
+  animation: fadeIn 1s 1.5s ease forwards;
+}
+
+.scroll-indicator span {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gray-600);
+}
+
+.scroll-arrow {
+  width: 20px;
+  height: 20px;
+  border-right: 1.5px solid var(--gray-600);
+  border-bottom: 1.5px solid var(--gray-600);
+  transform: rotate(45deg);
+  animation: bounceArrow 2s infinite;
+}
+
+@keyframes bounceArrow {
+  0%, 100% { transform: rotate(45deg) translateY(0); }
+  50% { transform: rotate(45deg) translateY(6px); }
+}
+
+@keyframes fadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* ============================================
+   SHARED SECTION STYLES
+   ============================================ */
+.section {
+  padding: clamp(4rem, 10vw, 8rem) clamp(1.5rem, 5vw, 4rem);
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.section-full {
+  padding: clamp(4rem, 10vw, 8rem) 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.section-number {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  color: var(--crimson);
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: var(--gray-500);
+  margin-top: 1rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.section-divider {
+  width: 40px;
+  height: 2px;
+  background: var(--crimson);
+  margin: 1.25rem auto 0;
+}
+
+/* Reveal animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s var(--ease-out-expo), transform 0.8s var(--ease-out-expo);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+
+/* ============================================
+   BIOGRAPHY TIMELINE
+   ============================================ */
+.timeline-section {
+  background: var(--black-light);
+  border-top: 1px solid rgba(255,255,255,0.04);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 28px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, var(--crimson-dark) 10%, var(--crimson-dark) 90%, transparent);
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 72px;
+  padding-bottom: 3rem;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 20px;
+  top: 6px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--black);
+  border: 2px solid var(--crimson);
+  z-index: 1;
+}
+
+.timeline-item.highlight .timeline-dot {
+  background: var(--crimson);
+  box-shadow: 0 0 12px rgba(196, 30, 58, 0.5);
+}
+
+.timeline-year {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 0.15em;
+  margin-bottom: 0.25rem;
+}
+
+.timeline-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.4rem;
+}
+
+.timeline-desc {
+  font-size: 0.9rem;
+  color: var(--gray-400);
+  line-height: 1.65;
+}
+
+/* ============================================
+   CHUCK NORRIS FACTS
+   ============================================ */
+.facts-section {
+  background: var(--black);
+  position: relative;
+  overflow: hidden;
+}
+
+.facts-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--gold-dark) 50%, transparent);
+}
+
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.25rem;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 5vw, 4rem);
+}
+
+.fact-card {
+  position: relative;
+  background: var(--black-lighter);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+  border-radius: 8px;
+  padding: 1.75rem;
+  transition: border-color 0.4s ease, transform 0.3s ease, box-shadow 0.4s ease;
+  overflow: hidden;
+}
+
+.fact-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(to right, var(--gold-dark), var(--gold), var(--gold-dark));
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.fact-card:hover {
+  border-color: rgba(212, 175, 55, 0.3);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(212, 175, 55, 0.06);
+}
+
+.fact-card:hover::before {
+  opacity: 1;
+}
+
+.fact-card.highlighted {
+  border-color: var(--gold) !important;
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.15) !important;
+}
+
+.fact-card.highlighted::before {
+  opacity: 1 !important;
+}
+
+.fact-number {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: rgba(212, 175, 55, 0.12);
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  line-height: 1;
+}
+
+.fact-text {
+  font-size: 0.95rem;
+  color: var(--gray-200);
+  line-height: 1.65;
+  position: relative;
+  z-index: 1;
+}
+
+.facts-btn-wrap {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+.btn-random {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  background: transparent;
+  border: 1px solid var(--gold-dark);
+  padding: 0.85rem 2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-random:hover {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.btn-random svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* ============================================
+   LEGENDARY SCENES
+   ============================================ */
+.scenes-section {
+  background: var(--black-light);
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+
+.scenes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 5vw, 4rem);
+}
+
+.scene-card {
+  position: relative;
+  background: var(--black);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.06);
+  transition: border-color 0.4s ease, transform 0.3s ease;
+}
+
+.scene-card:hover {
+  border-color: rgba(196, 30, 58, 0.3);
+  transform: translateY(-3px);
+}
+
+.scene-card-image {
+  position: relative;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+
+.scene-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease-out-expo);
+}
+
+.scene-card:hover .scene-card-image img {
+  transform: scale(1.05);
+}
+
+.scene-card-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10,10,10,0.9) 0%, transparent 60%);
+}
+
+.scene-card-body {
+  padding: 1.5rem;
+}
+
+.scene-card-year {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--crimson);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+
+.scene-card-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+}
+
+.scene-card-desc {
+  font-size: 0.88rem;
+  color: var(--gray-400);
+  line-height: 1.6;
+}
+
+/* ============================================
+   BRUCE LEE CONNECTION
+   ============================================ */
+.bruce-section {
+  position: relative;
+  background: var(--black);
+  overflow: hidden;
+}
+
+.bruce-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--crimson-dark) 50%, transparent);
+}
+
+.bruce-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.bruce-story h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.75rem;
+  margin-top: 2rem;
+}
+
+.bruce-story h3:first-child {
+  margin-top: 0;
+}
+
+.bruce-story p {
+  font-size: 0.95rem;
+  color: var(--gray-300);
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.bruce-image {
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.bruce-image img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  filter: brightness(0.85) contrast(1.05);
+}
+
+.bruce-quotes {
+  position: sticky;
+  top: 100px;
+}
+
+.bruce-quote-card {
+  background: var(--black-lighter);
+  border-left: 3px solid var(--crimson);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 0 6px 6px 0;
+}
+
+.bruce-quote-card blockquote {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--gray-200);
+  line-height: 1.7;
+  margin-bottom: 0.5rem;
+}
+
+.bruce-quote-card cite {
+  font-size: 0.8rem;
+  color: var(--gray-500);
+  font-style: normal;
+}
+
+/* ============================================
+   INNER CIRCLE
+   ============================================ */
+.circle-section {
+  background: var(--black-light);
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+
+.circle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.circle-card {
+  background: var(--black);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 8px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: border-color 0.4s ease, transform 0.3s ease;
+}
+
+.circle-card:hover {
+  border-color: rgba(196, 30, 58, 0.25);
+  transform: translateY(-3px);
+}
+
+.circle-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--gray-800);
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--crimson);
+  border: 2px solid var(--crimson-dark);
+}
+
+.circle-name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.25rem;
+}
+
+.circle-role {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--crimson);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.75rem;
+}
+
+.circle-desc {
+  font-size: 0.85rem;
+  color: var(--gray-400);
+  line-height: 1.6;
+}
+
+/* ============================================
+   MARTIAL ARTS LEGACY
+   ============================================ */
+.legacy-section {
+  background: var(--black);
+  position: relative;
+}
+
+.legacy-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--crimson-dark) 50%, transparent);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto 4rem;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: var(--black-lighter);
+  border: 1px solid rgba(196, 30, 58, 0.15);
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--crimson);
+}
+
+.stat-number {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  color: var(--white-pure);
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: var(--gray-500);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.belts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  max-width: 1000px;
+  margin: 0 auto 4rem;
+}
+
+.belt-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: var(--black-lighter);
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+.belt-grade {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--gold);
+  background: rgba(212, 175, 55, 0.1);
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  white-space: nowrap;
+  letter-spacing: 0.05em;
+}
+
+.belt-name {
+  font-size: 0.95rem;
+  color: var(--gray-200);
+  font-weight: 500;
+}
+
+.code-of-honor {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.code-of-honor h3 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--white);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.code-list {
+  list-style: none;
+  counter-reset: code-counter;
+}
+
+.code-list li {
+  counter-increment: code-counter;
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  font-size: 0.95rem;
+  color: var(--gray-300);
+  line-height: 1.65;
+}
+
+.code-list li::before {
+  content: counter(code-counter);
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--crimson);
+  font-size: 1rem;
+  min-width: 28px;
+  text-align: right;
+  padding-top: 1px;
+}
+
+/* ============================================
+   CULTURAL IMPACT
+   ============================================ */
+.culture-section {
+  background: var(--black-light);
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.culture-card {
+  background: var(--black);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 8px;
+  padding: 2rem;
+  transition: border-color 0.4s ease;
+}
+
+.culture-card:hover {
+  border-color: rgba(196, 30, 58, 0.2);
+}
+
+.culture-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(196, 30, 58, 0.1);
+  border-radius: 8px;
+  margin-bottom: 1.25rem;
+  color: var(--crimson);
+  font-size: 1.2rem;
+}
+
+.culture-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.75rem;
+}
+
+.culture-card p {
+  font-size: 0.9rem;
+  color: var(--gray-400);
+  line-height: 1.65;
+}
+
+/* ============================================
+   REAL QUOTES
+   ============================================ */
+.quotes-section {
+  background: var(--black);
+  position: relative;
+}
+
+.quotes-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--gold-dark) 50%, transparent);
+}
+
+.quotes-stack {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.quote-block {
+  position: relative;
+  padding: 2rem 2.5rem;
+  background: var(--black-lighter);
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+.quote-mark {
+  position: absolute;
+  top: -8px;
+  left: 24px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 5rem;
+  color: var(--gold-dark);
+  opacity: 0.3;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.quote-block blockquote {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--gray-200);
+  line-height: 1.75;
+  position: relative;
+  z-index: 1;
+}
+
+.quote-block cite {
+  display: block;
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  font-style: normal;
+  color: var(--gold-dark);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* ============================================
+   MEMORIAL FOOTER
+   ============================================ */
+.memorial {
+  text-align: center;
+  padding: clamp(5rem, 12vw, 10rem) 2rem;
+  background: var(--black);
+  position: relative;
+}
+
+.memorial::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--crimson-dark) 50%, transparent);
+}
+
+.memorial-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+
+.memorial-dates {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 300;
+  color: var(--gold);
+  letter-spacing: 0.15em;
+  margin-bottom: 2rem;
+}
+
+.memorial-msg {
+  font-size: 1rem;
+  color: var(--gray-400);
+  max-width: 550px;
+  margin: 0 auto 3rem;
+  line-height: 1.75;
+  font-style: italic;
+}
+
+.memorial-line {
+  width: 40px;
+  height: 2px;
+  background: var(--crimson);
+  margin: 0 auto 3rem;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: var(--black);
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+
+footer p {
+  font-size: 0.8rem;
+  color: var(--gray-600);
+  margin-bottom: 0.5rem;
+}
+
+footer a {
+  font-size: 0.75rem;
+  color: var(--gray-500);
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: var(--gold);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1024px) {
+  .bruce-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .bruce-quotes {
+    position: static;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .facts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scenes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .culture-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .circle-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .timeline::before {
+    left: 18px;
+  }
+
+  .timeline-item {
+    padding-left: 52px;
+  }
+
+  .timeline-dot {
+    left: 10px;
+  }
+
+  .quote-block {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat-card {
+    padding: 1.25rem 0.75rem;
+  }
+
+  .belts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="nav" id="navbar">
+  <div class="nav-logo">C<span>N</span></div>
+  <ul class="nav-links">
+    <li><a href="#bio">Bio</a></li>
+    <li><a href="#facts">Facts</a></li>
+    <li><a href="#scenes">Scenes</a></li>
+    <li><a href="#bruce-lee">Bruce Lee</a></li>
+    <li><a href="#legacy">Legacy</a></li>
+    <li><a href="#quotes">Quotes</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#bio" onclick="closeMobile()">Biography</a>
+  <a href="#facts" onclick="closeMobile()">Facts</a>
+  <a href="#scenes" onclick="closeMobile()">Scenes</a>
+  <a href="#bruce-lee" onclick="closeMobile()">Bruce Lee</a>
+  <a href="#circle" onclick="closeMobile()">Inner Circle</a>
+  <a href="#legacy" onclick="closeMobile()">Legacy</a>
+  <a href="#culture" onclick="closeMobile()">Cultural Impact</a>
+  <a href="#quotes" onclick="closeMobile()">Quotes</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="https://cdn.sortiraparis.com/images/80/1467/1257270-chuck-norris-est-mort-l-acteur-et-legende-du-cinema-d-action-est-decede.jpg" alt="Chuck Norris portrait" loading="eager">
+  </div>
+  <div class="hero-gradient-anim"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">In Memoriam</p>
+    <h1 class="hero-title">Chuck Norris</h1>
+    <p class="hero-dates">1940 &mdash; 2026</p>
+    <p class="hero-tagline">The Man. The Legend. The Myth.</p>
+    <p class="hero-dedication">Ragnar + Andr&eacute; Honor You</p>
+    <div class="hero-line"></div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ===== BIOGRAPHY TIMELINE ===== -->
+<section class="section-full timeline-section" id="bio">
+  <div class="section" style="padding-top:0; padding-bottom:0;">
+    <div class="section-header reveal">
+      <div class="section-number">01 &mdash; Biography</div>
+      <h2 class="section-title">The Life of a Legend</h2>
+      <p class="section-subtitle">Carlos Ray "Chuck" Norris — from a humble childhood in Ryan, Oklahoma, to becoming the most iconic action star on the planet.</p>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item reveal highlight">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">1940</div>
+        <div class="timeline-title">Born in Ryan, Oklahoma</div>
+        <div class="timeline-desc">Carlos Ray Norris arrives on March 10, 1940 — the eldest of three brothers. His father was a WWII veteran; the family lived in poverty after his father's abandonment.</div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">1958</div>
+        <div class="timeline-title">Enlists in the U.S. Air Force</div>
+        <div class="timeline-desc">Two months after high school graduation, Chuck joins the Air Force. At Lackland AFB in Texas, "Carlos" becomes "Chuck" — a nickname given by a fellow airman that stuck forever.</div>
+      </div>
+
+      <div class="timeline-item reveal highlight">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">1958–1962</div>
+        <div class="timeline-title">Discovers Martial Arts in Korea</div>
+        <div class="timeline-desc">Stationed at Osan Air Base, South Korea, Chuck witnesses martial artists training outdoors and is transfixed. He begins studying Tang Soo Do under Master Jae Chul Shin, training 5 hours daily. He earns his black belt in Seoul.</div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">1964</div>
+        <div class="timeline-title">First Tournament</div>
+        <div class="timeline-desc">Opens a martial arts studio in Torrance, CA and begins competing. He loses his first three tournaments — but doesn't quit. The fire is lit.</div>
+      </div>
+
+      <div class="timeline-item reveal highlight">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">1968</div>
+        <div class="timeline-title">Meets Bruce Lee at Madison Square Garden</div>
+        <div class="timeline-desc">After winning the World Middleweight Karate Championship, Chuck meets Bruce Lee in an elevator. They train until 4 AM that same night. A legendary friendship is born.</div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">1968–1974</div>
+        <div class="timeline-title">Undefeated World Champion</div>
+        <div class="timeline-desc">Wins the Professional Middleweight Karate Championship and defends it for six straight years. Career record: 183 wins, 10 losses, 2 draws. Named Black Belt Magazine Fighter of the Year.</div>
+      </div>
+
+      <div class="timeline-item reveal highlight">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">1972</div>
+        <div class="timeline-title">Way of the Dragon</div>
+        <div class="timeline-desc">Stars opposite Bruce Lee in the legendary Colosseum fight scene — filmed illegally inside the actual Roman Colosseum. The film grosses $130M worldwide and launches Chuck's screen career.</div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">1977</div>
+        <div class="timeline-title">First Starring Role</div>
+        <div class="timeline-desc">Breaker! Breaker! marks Chuck's first time as a leading man. Good Guys Wear Black follows in 1978, grossing $18M on a $1M budget — a massive hit that proves he can carry a film.</div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">1983–1986</div>
+        <div class="timeline-title">The Cannon Films Era</div>
+        <div class="timeline-desc">Lone Wolf McQuade, Missing in Action, Code of Silence, Invasion U.S.A., and The Delta Force — Chuck becomes the king of 80s action cinema with a string of box office hits.</div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">1989</div>
+        <div class="timeline-title">Hollywood Walk of Fame</div>
+        <div class="timeline-desc">Chuck Norris receives his star on the Hollywood Walk of Fame, cementing his place in entertainment history.</div>
+      </div>
+
+      <div class="timeline-item reveal highlight">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">1993–2001</div>
+        <div class="timeline-title">Walker, Texas Ranger</div>
+        <div class="timeline-desc">Eight seasons on CBS, reaching 15–20 million viewers per episode. Chuck performs his own stunts well into his 50s. The roundhouse kick becomes his signature. Conan O'Brien's "Walker Lever" keeps the legend alive for a new generation.</div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2005</div>
+        <div class="timeline-title">Chuck Norris Facts Explode</div>
+        <div class="timeline-desc">18-year-old Ian Spector posts "Chuck Norris Facts" online. The site gets 10,000 visits overnight, then 20 million per month. A global meme phenomenon is born — one of the first truly viral internet memes.</div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2012</div>
+        <div class="timeline-title">The Expendables 2</div>
+        <div class="timeline-desc">Chuck's final major film role. He enters alone, having eliminated an entire enemy force, and delivers a Chuck Norris Fact as his punchline. Grosses $310M+ worldwide. He steals every scene.</div>
+      </div>
+
+      <div class="timeline-item reveal highlight">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">March 19, 2026</div>
+        <div class="timeline-title">Rest in Power</div>
+        <div class="timeline-desc">Chuck Norris passes away at age 86 in Hawaii, surrounded by his family. His family's statement: "To him, you were more than just fans; you were his friends." He is survived by wife Gena, five children, and 13 grandchildren.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHUCK NORRIS FACTS ===== -->
+<section class="section-full facts-section" id="facts">
+  <div class="section" style="padding-top:0; padding-bottom:0;">
+    <div class="section-header reveal">
+      <div class="section-number">02 &mdash; The Facts</div>
+      <h2 class="section-title" style="color: var(--gold);">Chuck Norris Facts</h2>
+      <p class="section-subtitle">The internet meme that defined a generation. These aren't jokes — they're warnings.</p>
+      <div class="section-divider" style="background: var(--gold-dark);"></div>
+    </div>
+  </div>
+
+  <div class="facts-grid" id="factsGrid">
+    <div class="fact-card reveal"><div class="fact-number">01</div><div class="fact-text">Chuck Norris doesn't do push-ups. He pushes the Earth down.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">02</div><div class="fact-text">Chuck Norris counted to infinity — twice.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">03</div><div class="fact-text">When the Boogeyman goes to sleep every night, he checks his closet for Chuck Norris.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">04</div><div class="fact-text">Chuck Norris doesn't wear a watch. He decides what time it is.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">05</div><div class="fact-text">Death once had a near-Chuck-Norris experience.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">06</div><div class="fact-text">Chuck Norris can slam a revolving door.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">07</div><div class="fact-text">When Chuck Norris enters a room, he doesn't turn the lights on. He turns the dark off.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">08</div><div class="fact-text">Chuck Norris is the reason Waldo is hiding.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">09</div><div class="fact-text">Superman wears Chuck Norris pajamas.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">10</div><div class="fact-text">Once a cobra bit Chuck Norris' leg. After five days of excruciating pain, the cobra died.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">11</div><div class="fact-text">Chuck Norris once kicked a horse in the chin. Its descendants are now known as giraffes.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">12</div><div class="fact-text">There is no theory of evolution. Just a list of creatures Chuck Norris allows to live.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">13</div><div class="fact-text">Chuck Norris can build a snowman out of rain.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">14</div><div class="fact-text">Chuck Norris' calendar goes straight from March 31st to April 2nd. No one fools Chuck Norris.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">15</div><div class="fact-text">Chuck Norris can strangle you with a cordless phone.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">16</div><div class="fact-text">When Alexander Graham Bell invented the telephone, he already had 3 missed calls from Chuck Norris.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">17</div><div class="fact-text">Chuck Norris destroyed the periodic table because he only recognizes the element of surprise.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">18</div><div class="fact-text">They wanted to put Chuck Norris' face on Mount Rushmore. But the granite wasn't hard enough for his beard.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">19</div><div class="fact-text">Chuck Norris has a diary. It's called the Guinness Book of World Records.</div></div>
+    <div class="fact-card reveal"><div class="fact-number">20</div><div class="fact-text">Chuck Norris can divide by zero.</div></div>
+  </div>
+
+  <div class="facts-btn-wrap">
+    <button class="btn-random" id="randomFactBtn" onclick="highlightRandomFact()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+      Random Fact
+    </button>
+  </div>
+</section>
+
+<!-- ===== LEGENDARY SCENES ===== -->
+<section class="section-full scenes-section" id="scenes">
+  <div class="section" style="padding-top:0; padding-bottom:0;">
+    <div class="section-header reveal">
+      <div class="section-number">03 &mdash; Filmography</div>
+      <h2 class="section-title">Legendary Scenes</h2>
+      <p class="section-subtitle">The most iconic moments from a career that defined the action genre.</p>
+      <div class="section-divider"></div>
+    </div>
+  </div>
+
+  <div class="scenes-grid">
+    <div class="scene-card reveal">
+      <div class="scene-card-image">
+        <img src="https://cdn1.faroutmagazine.co.uk/uploads/1/2023/06/Bruce-Lee-Chuck-Norris-Fight-Far-Out-Magazine-F-1140x855.jpg" alt="Way of the Dragon Colosseum fight" loading="lazy">
+      </div>
+      <div class="scene-card-body">
+        <div class="scene-card-year">1972</div>
+        <div class="scene-card-title">Way of the Dragon — The Colosseum Fight</div>
+        <div class="scene-card-desc">One of the greatest martial arts fights ever filmed. Bruce Lee vs. Chuck Norris inside the actual Roman Colosseum — filmed illegally. 10 minutes of pure, authentic combat between two real champions.</div>
+      </div>
+    </div>
+
+    <div class="scene-card reveal">
+      <div class="scene-card-image">
+        <img src="https://mikestakeonthemovies.com/wp-content/uploads/2016/07/missing-in-action.jpg" alt="Missing in Action" loading="lazy">
+      </div>
+      <div class="scene-card-body">
+        <div class="scene-card-year">1984</div>
+        <div class="scene-card-title">Missing in Action — The Rescue</div>
+        <div class="scene-card-desc">Colonel James Braddock returns to Vietnam to rescue imprisoned soldiers. Pure minimalist action — no dialogue needed. Dedicated to Chuck's brother Wieland, killed in Vietnam.</div>
+      </div>
+    </div>
+
+    <div class="scene-card reveal">
+      <div class="scene-card-image">
+        <img src="https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/05/how-did-the-original-walker-texas-ranger-end-chuck-norris.jpg" alt="Lone Wolf McQuade" loading="lazy">
+      </div>
+      <div class="scene-card-body">
+        <div class="scene-card-year">1983</div>
+        <div class="scene-card-title">Lone Wolf McQuade — Truck From the Grave</div>
+        <div class="scene-card-desc">Buried alive in his own truck by David Carradine, McQuade opens a beer, pours it over his head, fires up the engine, and blasts out of the ground. The defining Chuck Norris image: sheer, outrageous indestructibility.</div>
+      </div>
+    </div>
+
+    <div class="scene-card reveal">
+      <div class="scene-card-image">
+        <img src="https://i.ytimg.com/vi/nE6ePc77kYE/maxresdefault.jpg" alt="Delta Force motorcycle" loading="lazy">
+      </div>
+      <div class="scene-card-body">
+        <div class="scene-card-year">1986</div>
+        <div class="scene-card-title">Delta Force — Motorcycle with Rocket Launchers</div>
+        <div class="scene-card-desc">Co-starring Lee Marvin. Norris on a military motorcycle equipped with rocket launchers, hunting terrorists in the desert. The scene became shorthand for 80s excess done right.</div>
+      </div>
+    </div>
+
+    <div class="scene-card reveal">
+      <div class="scene-card-image">
+        <img src="https://www.hollywoodreporter.com/wp-content/uploads/2023/07/Walker-Texas-Ranger-Chuck-Norris-Still-Everett-T4DWATE_EC001-H-2023.jpg?w=1296&h=730&crop=1" alt="Walker Texas Ranger" loading="lazy">
+      </div>
+      <div class="scene-card-body">
+        <div class="scene-card-year">1993–2001</div>
+        <div class="scene-card-title">Walker, Texas Ranger — The Roundhouse Kicks</div>
+        <div class="scene-card-desc">Eight seasons of justice served by roundhouse kick. 15–20 million viewers per episode. Chuck performed his own stunts well into his 50s. The show that made the roundhouse kick synonymous with Chuck Norris.</div>
+      </div>
+    </div>
+
+    <div class="scene-card reveal">
+      <div class="scene-card-image">
+        <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2023/06/expendables-2-chuck-norris.jpg" alt="The Expendables 2" loading="lazy">
+      </div>
+      <div class="scene-card-body">
+        <div class="scene-card-year">2012</div>
+        <div class="scene-card-title">The Expendables 2 — The Cobra Joke</div>
+        <div class="scene-card-desc">"I once was bitten by a king cobra snake... After 5 days of agonizing pain, the snake died." A masterclass in fan-service. Joined Stallone, Schwarzenegger, Willis, and Van Damme — and still stole the show. $310M+ worldwide.</div>
+      </div>
+    </div>
+
+    <div class="scene-card reveal">
+      <div class="scene-card-image">
+        <img src="https://townsquare.media/site/442/files/2015/03/chuck-norris-kick.jpg" alt="Code of Silence" loading="lazy">
+      </div>
+      <div class="scene-card-body">
+        <div class="scene-card-year">1985</div>
+        <div class="scene-card-title">Code of Silence — "When I Want Your Opinion..."</div>
+        <div class="scene-card-desc">Directed by Andrew Davis (The Fugitive). Chuck's best-reviewed film — he plays a Chicago cop who breaks the code of silence. Roger Ebert approved. "When I want your opinion, I'll beat it out of you."</div>
+      </div>
+    </div>
+
+    <div class="scene-card reveal">
+      <div class="scene-card-image">
+        <img src="https://batousai.com/cdn/shop/articles/cn-vid-set-01-1-1548176637-972228.jpg?v=1697376310&width=1900" alt="Invasion USA" loading="lazy">
+      </div>
+      <div class="scene-card-body">
+        <div class="scene-card-year">1985</div>
+        <div class="scene-card-title">Invasion U.S.A. — The Villain's Nightmare</div>
+        <div class="scene-card-desc">Matt Hunter vs. an entire Soviet-backed invasion force. The villain Rostov is so terrified of Chuck he has nightmares about getting his face kicked off. Two UZIs, one man, thousands of terrorists.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BRUCE LEE CONNECTION ===== -->
+<section class="section bruce-section" id="bruce-lee">
+  <div class="section-header reveal">
+    <div class="section-number">04 &mdash; The Brotherhood</div>
+    <h2 class="section-title">The Bruce Lee Connection</h2>
+    <p class="section-subtitle">Two warriors. Two legends. One unforgettable friendship.</p>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="bruce-image reveal">
+    <img src="https://img.pastemagazine.com/wp-content/uploads/2025/01/15110513/way-of-the-dragon-bruce-lee-chuck-norris-main.jpg" alt="Bruce Lee and Chuck Norris in Way of the Dragon" loading="lazy">
+  </div>
+
+  <div class="bruce-grid">
+    <div class="bruce-story reveal">
+      <h3>How They Met (1968)</h3>
+      <p>It started in an elevator at Madison Square Garden. Chuck had just won the World Middleweight Karate Championship. Bruce Lee — then known for <em>The Green Hornet</em> — recognized him and struck up a conversation about martial arts philosophy.</p>
+      <p>What followed was an impromptu training session in the hotel hallway that lasted from midnight to 4 AM. Lee had a 7 AM flight. Before leaving, he said: "Let's work out together when we both get back to Los Angeles." They did.</p>
+
+      <h3>Training Together (1968–1972)</h3>
+      <p>For two years, they trained at Lee's backyard gym in Culver City, Los Angeles, two to three times per week. The exchange was mutual and profound:</p>
+      <p>Lee taught Norris Chinese Wing Chun concepts, Jeet Kune Do principles, and the one-inch punch. Norris taught Lee high kicks — Lee originally believed kicks should only go below the waist. Norris convinced him otherwise, fundamentally shaping Lee's style in his subsequent films.</p>
+
+      <h3>Way of the Dragon — The Colosseum (1972)</h3>
+      <p>Bruce called Chuck: "I've done two movies and they're really successful in Hong Kong. I want to do a movie now with a fight scene that everyone will remember. I want to do the fight scene in the Colosseum in Rome, and I want you to be my opponent."</p>
+      <p>Chuck asked: "Well, Bruce — who wins?" Lee replied: "I win. I'm the star of the movie."</p>
+      <p>The fight was filmed <strong>illegally inside the actual Roman Colosseum</strong>. The choreography was largely improvised — both men drew from two years of training together, calling moves instinctively. The result is 10 minutes of unparalleled authenticity.</p>
+
+      <h3>Lee's Death & Legacy</h3>
+      <p>Bruce Lee died on July 20, 1973, at age 32. Norris was devastated. In a secretly recorded conversation, when asked who would win in a real fight, Norris answered without hesitation: "Bruce, of course. Nobody could beat him."</p>
+      <p>Their friendship transcended competition, film, and nationality. The Colosseum fight remains their shared monument — two real champions treated as gladiators.</p>
+    </div>
+
+    <div class="bruce-quotes reveal">
+      <div class="bruce-quote-card">
+        <blockquote>"Bruce and I worked out for two years together. He taught me a lot of his Chinese techniques, and I showed him a lot of our techniques of kicks. When we did the fight scene we pretty much just put it together right there."</blockquote>
+        <cite>— Chuck Norris</cite>
+      </div>
+      <div class="bruce-quote-card">
+        <blockquote>"I don't want to make you out to be a bad guy. When I kill you, I'm going to put your uniform across your chest and put your belt there — so it's like two gladiators fighting each other."</blockquote>
+        <cite>— Bruce Lee, to Chuck Norris</cite>
+      </div>
+      <div class="bruce-quote-card">
+        <blockquote>"He was the first man in film history to show that a smaller man could defeat a larger man using martial arts skill and speed."</blockquote>
+        <cite>— Chuck Norris on Bruce Lee</cite>
+      </div>
+      <div class="bruce-quote-card">
+        <blockquote>"The time I spent with him going through this whole thing... was something I will never forget."</blockquote>
+        <cite>— Chuck Norris</cite>
+      </div>
+      <div class="bruce-quote-card">
+        <blockquote>"Bruce, of course. Nobody could beat him."</blockquote>
+        <cite>— Chuck Norris, when asked privately who would win in a real fight</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INNER CIRCLE ===== -->
+<section class="section circle-section" id="circle">
+  <div class="section-header reveal">
+    <div class="section-number">05 &mdash; Inner Circle</div>
+    <h2 class="section-title">Close Friends & Family</h2>
+    <p class="section-subtitle">The people closest to the legend.</p>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="circle-grid">
+    <div class="circle-card reveal">
+      <div class="circle-avatar">BL</div>
+      <div class="circle-name">Bruce Lee</div>
+      <div class="circle-role">Training Partner & Friend</div>
+      <div class="circle-desc">Met in 1968 at MSG. Trained together for 2 years. Co-starred in Way of the Dragon. Their friendship transcended competition and nationality.</div>
+    </div>
+
+    <div class="circle-card reveal">
+      <div class="circle-avatar">SM</div>
+      <div class="circle-name">Steve McQueen</div>
+      <div class="circle-role">Student & Mentor</div>
+      <div class="circle-desc">The Hollywood icon trained with Chuck and became the person who first encouraged and urged him to pursue acting — directly responsible for his screen career.</div>
+    </div>
+
+    <div class="circle-card reveal">
+      <div class="circle-avatar">BW</div>
+      <div class="circle-name">Bob Wall</div>
+      <div class="circle-role">Training Partner & Co-Star</div>
+      <div class="circle-desc">One of Chuck's closest longtime friends. Fellow black belt and karate champion. Appeared alongside Chuck in Way of the Dragon and in Enter the Dragon with Bruce Lee.</div>
+    </div>
+
+    <div class="circle-card reveal">
+      <div class="circle-avatar">AN</div>
+      <div class="circle-name">Aaron Norris</div>
+      <div class="circle-role">Brother & Director</div>
+      <div class="circle-desc">Chuck's younger brother became his closest creative collaborator. Directed many of Chuck's films including Delta Force 2, The Hitman, Sidekicks, and Top Dog.</div>
+    </div>
+
+    <div class="circle-card reveal">
+      <div class="circle-avatar">GO</div>
+      <div class="circle-name">Gena O'Kelley</div>
+      <div class="circle-role">Wife (1998–2026)</div>
+      <div class="circle-desc">Met Chuck in 1997 on the set of Walker, Texas Ranger. His closest companion and business partner for 28 years. She was with him when he died in Hawaii.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MARTIAL ARTS LEGACY ===== -->
+<section class="section legacy-section" id="legacy">
+  <div class="section-header reveal">
+    <div class="section-number">06 &mdash; Martial Arts</div>
+    <h2 class="section-title">The Martial Arts Legacy</h2>
+    <p class="section-subtitle">Six black belts. 183 wins. Undefeated champion for six straight years.</p>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card reveal">
+      <div class="stat-number" data-target="183">0</div>
+      <div class="stat-label">Career Wins</div>
+    </div>
+    <div class="stat-card reveal">
+      <div class="stat-number" data-target="6">0</div>
+      <div class="stat-label">Black Belts</div>
+    </div>
+    <div class="stat-card reveal">
+      <div class="stat-number" data-target="32">0</div>
+      <div class="stat-label">Karate Schools</div>
+    </div>
+    <div class="stat-card reveal">
+      <div class="stat-number" data-target="6">0</div>
+      <div class="stat-label">Years Undefeated</div>
+    </div>
+  </div>
+
+  <div class="section-header reveal" style="margin-bottom:2rem;">
+    <h3 style="font-family:var(--font-display); font-size:1.3rem; font-weight:600; color:var(--white);">Black Belts Held</h3>
+  </div>
+
+  <div class="belts-grid">
+    <div class="belt-item reveal">
+      <div class="belt-grade">10th Dan</div>
+      <div class="belt-name">Chun Kuk Do (Chuck Norris System)</div>
+    </div>
+    <div class="belt-item reveal">
+      <div class="belt-grade">9th Dan</div>
+      <div class="belt-name">Tang Soo Do</div>
+    </div>
+    <div class="belt-item reveal">
+      <div class="belt-grade">8th Dan</div>
+      <div class="belt-name">Taekwondo (Grand Master)</div>
+    </div>
+    <div class="belt-item reveal">
+      <div class="belt-grade">5th Dan</div>
+      <div class="belt-name">Karate (Shito-Ryu, Shotokan)</div>
+    </div>
+    <div class="belt-item reveal">
+      <div class="belt-grade">3rd Dan</div>
+      <div class="belt-name">Brazilian Jiu-Jitsu (Machado)</div>
+    </div>
+    <div class="belt-item reveal">
+      <div class="belt-grade">1st Dan</div>
+      <div class="belt-name">Judo</div>
+    </div>
+  </div>
+
+  <div class="code-of-honor reveal">
+    <h3>Chun Kuk Do — Code of Honor</h3>
+    <ol class="code-list">
+      <li>I will develop myself to the maximum of my potential in all ways.</li>
+      <li>I will forget the mistakes of the past and press on to greater achievements.</li>
+      <li>I will continually work at developing love, happiness, and loyalty in my family.</li>
+      <li>I will look for the good in all people and make them feel worthwhile.</li>
+      <li>If I have nothing good to say about a person, I will say nothing.</li>
+      <li>I will always be as enthusiastic about the success of others as I am about my own.</li>
+      <li>I will maintain an attitude of open-mindedness.</li>
+      <li>I will maintain respect for those in authority and demonstrate this respect at all times.</li>
+      <li>I will always remain loyal to my God, my country, my family, and my friends.</li>
+      <li>I will remain highly goal-oriented throughout my life because that positive attitude helps my family, my country, and my God.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== CULTURAL IMPACT ===== -->
+<section class="section culture-section" id="culture">
+  <div class="section-header reveal">
+    <div class="section-number">07 &mdash; Cultural Impact</div>
+    <h2 class="section-title">Beyond the Screen</h2>
+    <p class="section-subtitle">How Chuck Norris shaped internet culture, television, and an entire generation.</p>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="culture-grid">
+    <div class="culture-card reveal">
+      <div class="culture-icon">💻</div>
+      <h3>Birth of the Meme (2005)</h3>
+      <p>18-year-old Ian Spector swapped "Vin Diesel" for "Chuck Norris" in a SomethingAwful.com joke generator. 10,000 visits overnight. 20 million per month within weeks. One of the pioneering works of the modern meme format — before "meme" was even a mainstream word.</p>
+    </div>
+
+    <div class="culture-card reveal">
+      <div class="culture-icon">📺</div>
+      <h3>The Walker Lever</h3>
+      <p>Conan O'Brien installed a lever on Late Night that played random Walker, Texas Ranger fight clips. It became one of the longest-running gags in late night history, keeping Chuck in the cultural consciousness years after the show ended.</p>
+    </div>
+
+    <div class="culture-card reveal">
+      <div class="culture-icon">🥋</div>
+      <h3>Kickstart Kids</h3>
+      <p>Founded in 1990, Chuck's signature charity provides free martial arts training in public schools for at-risk youth. Using karate to build self-esteem, discipline, and resistance to drugs and gang recruitment. Hundreds of thousands of children served.</p>
+    </div>
+
+    <div class="culture-card reveal">
+      <div class="culture-icon">⭐</div>
+      <h3>Hollywood Walk of Fame</h3>
+      <p>Chuck received his star on the Walk of Fame in 1989, cementing his place alongside the greatest names in entertainment history. One of the few action stars to earn the honor during the peak of the genre.</p>
+    </div>
+
+    <div class="culture-card reveal">
+      <div class="culture-icon">🗿</div>
+      <h3>The Budapest Statue</h3>
+      <p>In 2024, a bronze statue of Chuck Norris was erected at the Megyeri Bridge in Budapest, Hungary — one of the only statues of an American action star in Europe. A testament to his truly global cultural impact.</p>
+    </div>
+
+    <div class="culture-card reveal">
+      <div class="culture-icon">🇺🇸</div>
+      <h3>Political Influence</h3>
+      <p>One of Hollywood's most prominent conservative voices. His endorsement of Mike Huckabee in 2008 spawned legendary "Chuck Norris approved" campaign ads. Texas Governor Greg Abbott honored him as exemplifying "the toughness, determination, and patriotism that make Texas exceptional."</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REAL QUOTES ===== -->
+<section class="section quotes-section" id="quotes">
+  <div class="section-header reveal">
+    <div class="section-number">08 &mdash; In His Words</div>
+    <h2 class="section-title">Real Quotes</h2>
+    <p class="section-subtitle">Not facts. Not jokes. His actual words — the philosophy of a champion.</p>
+    <div class="section-divider" style="background: var(--gold-dark);"></div>
+  </div>
+
+  <div class="quotes-stack">
+    <div class="quote-block reveal">
+      <div class="quote-mark">&ldquo;</div>
+      <blockquote>I've always found that anything worth achieving will always have obstacles in the way and you've got to have that drive and determination to overcome those obstacles on route to whatever it is that you want to accomplish.</blockquote>
+      <cite>Chuck Norris</cite>
+    </div>
+
+    <div class="quote-block reveal">
+      <div class="quote-mark">&ldquo;</div>
+      <blockquote>A lot of people give up just before they're about to make it. You know, you never know when that next obstacle is going to be the last one.</blockquote>
+      <cite>Chuck Norris</cite>
+    </div>
+
+    <div class="quote-block reveal">
+      <div class="quote-mark">&ldquo;</div>
+      <blockquote>Whatever luck I had, I made. I was never a natural athlete, but I paid my dues in sweat and concentration and took the time necessary to learn karate and become a world champion.</blockquote>
+      <cite>Chuck Norris</cite>
+    </div>
+
+    <div class="quote-block reveal">
+      <div class="quote-mark">&ldquo;</div>
+      <blockquote>Men are like steel. When they lose their temper, they lose their worth.</blockquote>
+      <cite>Chuck Norris</cite>
+    </div>
+
+    <div class="quote-block reveal">
+      <div class="quote-mark">&ldquo;</div>
+      <blockquote>A true hero isn't measured by the size of his strength, but by the strength of his heart.</blockquote>
+      <cite>Chuck Norris</cite>
+    </div>
+
+    <div class="quote-block reveal">
+      <div class="quote-mark">&ldquo;</div>
+      <blockquote>There is no finish line. When you reach one goal, find a new one.</blockquote>
+      <cite>Chuck Norris</cite>
+    </div>
+
+    <div class="quote-block reveal">
+      <div class="quote-mark">&ldquo;</div>
+      <blockquote>You are not what has happened to you. You are what you choose to become.</blockquote>
+      <cite>Chuck Norris</cite>
+    </div>
+
+    <div class="quote-block reveal">
+      <div class="quote-mark">&ldquo;</div>
+      <blockquote>I gave my life to the Lord at 12. I started studying martial arts at 16. Between the two, I've been very, very blessed.</blockquote>
+      <cite>Chuck Norris</cite>
+    </div>
+
+    <div class="quote-block reveal">
+      <div class="quote-mark">&ldquo;</div>
+      <blockquote>We are all going to have battles in our life. It's a given. You can count on it. It's not when you get knocked down, it's whether you get up.</blockquote>
+      <cite>Chuck Norris</cite>
+    </div>
+
+    <div class="quote-block reveal">
+      <div class="quote-mark">&ldquo;</div>
+      <blockquote>The truth of the matter is that you always know the right thing to do. The hard part is doing it.</blockquote>
+      <cite>Chuck Norris</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MEMORIAL ===== -->
+<section class="memorial" id="memorial">
+  <div class="reveal">
+    <h2 class="memorial-title">Rest in Power, Chuck</h2>
+    <p class="memorial-dates">March 10, 1940 &mdash; March 19, 2026</p>
+    <div class="memorial-line"></div>
+    <p class="memorial-msg">"To him, you were more than just fans; you were his friends."<br>— The Norris Family</p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>A tribute to Carlos Ray "Chuck" Norris</p>
+  <p>Sources: <a href="https://en.wikipedia.org/wiki/Chuck_Norris" target="_blank" rel="noopener">Wikipedia</a> · <a href="https://www.nytimes.com/2026/03/20/movies/chuck-norris-dead.html" target="_blank" rel="noopener">New York Times</a> · <a href="https://www.washingtonpost.com/obituaries/2026/03/20/chuck-norris-dead/" target="_blank" rel="noopener">Washington Post</a> · <a href="https://www.bbc.com/news/live/cwynpwydp0xt" target="_blank" rel="noopener">BBC News</a></p>
+  <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a>
+</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+// ---- Navigation scroll effect ----
+const navbar = document.getElementById('navbar');
+let lastScroll = 0;
+
+window.addEventListener('scroll', () => {
+  const current = window.scrollY;
+  if (current > 50) {
+    navbar.classList.add('scrolled');
+  } else {
+    navbar.classList.remove('scrolled');
+  }
+  lastScroll = current;
+}, { passive: true });
+
+// ---- Mobile menu ----
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('active');
+  document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+});
+
+function closeMobile() {
+  hamburger.classList.remove('active');
+  mobileMenu.classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+// ---- Scroll reveal (IntersectionObserver) ----
+const revealElements = document.querySelectorAll('.reveal');
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.1,
+  rootMargin: '0px 0px -40px 0px'
+});
+
+revealElements.forEach(el => revealObserver.observe(el));
+
+// ---- Number counter animation ----
+const statNumbers = document.querySelectorAll('.stat-number[data-target]');
+let statsCounted = false;
+
+const statsObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting && !statsCounted) {
+      statsCounted = true;
+      statNumbers.forEach(num => {
+        const target = parseInt(num.getAttribute('data-target'));
+        let current = 0;
+        const increment = Math.max(1, Math.floor(target / 60));
+        const duration = 1500;
+        const stepTime = duration / (target / increment);
+
+        const timer = setInterval(() => {
+          current += increment;
+          if (current >= target) {
+            current = target;
+            clearInterval(timer);
+          }
+          num.textContent = current;
+        }, stepTime);
+      });
+    }
+  });
+}, { threshold: 0.3 });
+
+const statsGrid = document.querySelector('.stats-grid');
+if (statsGrid) statsObserver.observe(statsGrid);
+
+// ---- Random fact highlight ----
+function highlightRandomFact() {
+  const cards = document.querySelectorAll('.fact-card');
+  cards.forEach(c => c.classList.remove('highlighted'));
+
+  const randomIndex = Math.floor(Math.random() * cards.length);
+  const card = cards[randomIndex];
+  card.classList.add('highlighted');
+
+  card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+  setTimeout(() => {
+    card.classList.remove('highlighted');
+  }, 3000);
+}
+
+// ---- Smooth scroll for nav links ----
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      const offset = 80;
+      const top = target.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
